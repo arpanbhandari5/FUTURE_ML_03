@@ -1,0 +1,22 @@
+# Python / virtualenv-style folders (your project currently contains these)
+Lib/
+Scripts/
+share/
+etc/
+
+# Jupyter runtime / local caches
+.jupyter_runtime/
+.jupyter_runtime*/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Data (don’t upload large datasets by default)
+data/*.csv
+data/*.zip
+
+# Keep an empty data folder if needed
+!.gitkeep
